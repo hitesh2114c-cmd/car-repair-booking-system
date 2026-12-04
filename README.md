@@ -1,16 +1,32 @@
-# React + Vite
+# Car Repair Booking System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Description
+A web-based system for booking and managing car repair and maintenance services. Customers can schedule vehicle service appointments online, while administrators and service providers manage bookings through dedicated authentication portals.
 
-Currently, two official plugins are available:
+## Technologies Used
+- **Frontend:** React, Vite, HTML5, CSS3, JavaScript
+- **Backend & Database:** Supabase (Database & Authentication)
+- **Deployment & Tooling:** Vercel, ESLint, Git, GitHub
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Online Service Booking:** Schedule car repair and routine maintenance appointments through a responsive web interface.
+- **Authentication Portals:** Dedicated user and admin sign-in workflows powered by Supabase.
+- **Booking Management:** View, track, and manage scheduled repair and maintenance requests.
+- **Cloud Deployment:** Production build hosted on Vercel.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Execution Instructions
+1. **Clone the repository:**
+   ```bash
+    git clone https://github.com/hitesh2114c-cmd/car-repair-booking-system.git
+   cd car-repair-booking-system
+   ```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+3. **Configure environment variables:**
+   Create a `.env` file in the root directory and add your Supabase credentials (`VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`).
+4. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
